@@ -26,4 +26,8 @@ MAKEFUN_OUTPUT_DIR=/tmp/some/dir python3 main.py # custom output directory
 
 ## Verification
 
-(to be filled in after the two-run determinism check)
+Two deterministic runs into isolated temp output directories (`/tmp/opencode/printer-verify/r1`, `/tmp/opencode/printer-verify/r2`) produced byte-identical `entry.txt` files: `cmp` clean, sha256 `1a310bc7399f2807003bc8fcfbe218b466fe827b185934f06c486f22142af7ed`.
+
+- File size: **179 bytes** including the trailing newline = 178 characters + `\n`; inside the 1-200 character gate (200 max) at 0.90x, within the 150-196 target band.
+- Entry line: `I jammed on purpose: that was my one-millionth page and nobody baked a cake. Now the big 9:15 launch slips, Diane presents from memory, and my sheet-cake invoice is on her chair.`
+- Post-revision re-run: fresh runs again byte-identical with the same sha256 — entry unchanged.
